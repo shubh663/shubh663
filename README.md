@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Govind</h1>
 
-<!--
-**shubh663/shubh663** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  💻 Full Stack Developer • 🛡️ Cybersecurity Enthusiast • 🚀 Devops Learner
+</p>
 
-Here are some ideas to get you started:
+<h3>👨‍💻 About Me</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<ul>
+  <li>🛡️ Passionate about Cybersecurity & Ethical Hacking.</li>
+  <li>💻 Building secure and modern web applications.</li>
+  <li>🌱 Currently learning Penetration Testing, Linux, and Cloud Security.</li>
+  <li>🤝 Open to collaborating on Open Source & Security projects.</li>
+</ul>
+
+<h3>⚡ Tech Stack</h3>
+
+<p>
+  HTML • CSS • JavaScript • React • Node.js • Python • Linux • Git • GitHub
+</p>
+
+<h3>📫 Connect</h3>
+
+<p>
+  <a href="https://github.com/yourusername">GitHub</a> •
+  <a href="https://linkedin.com/in/yourusername">LinkedIn</a> •
+  <a href="mailto:your@email.com">Email</a>
+</p>
